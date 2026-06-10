@@ -1,0 +1,144 @@
+﻿序号,QA任务名1,QA任务名2,QA任务名3,QA任务名4,QA任务名5,QA任务名6,QA任务名7,QA任务名8,任务ID表中的任务名,任务ID
+1,叠衣服,叠衣服,叠衣服,叠衣服,叠衣服,,,,叠衣服,HM_BR_FB_*
+2,拆卸玩具,Take apart the toy,,,,,,,拆卸玩具,HM_LV_DD_001
+3,组装玩具,Assemble the toy,Assemble Toys,,,,,,组装玩具,HM_LV_AB_002
+4,整理零食、调料或玩具,,,,,,,,整理玩具,HM_LV_OS_003
+5,变形金刚组装,,,,,,,,变形金刚拼装,HM_LV_AB_004
+6,模型组装(乐高/高达),,,,,,,,模型拼装（乐高/高达）,HM_LV_AB_005
+7,Do Puzzles,拼拼图,,,,,,,拼拼图,HM_LV_AB_006
+8,分拣乐高/积木零件,分拣乐高 / 积木零件,分拣乐高/积木,,,,,,分拣乐高 / 积木零件,HM_LV_RT_007
+9,积木分类与收纳,,,,,,,,积木分类收纳,HM_LV_OS_008
+10,分拣棋子,Sort The Chess Pieces,分类棋子类,,,,,,分拣棋子,HM_LV_RT_009
+11,,,,,,,,,折纸,HM_LV_FB_010
+12,解开打结的粗线,,,,,,,,解开打结的粗线,HM_LV_TT_011
+13,整理耳机线/数据线,整理线材充电头,整理充电线头,,,,,,整理线材充电头,HM_LV_OS_012
+14,整理腰带,Organize belts,整理皮带,,,,,,整理腰带,HM_BR_FB_013
+15,扑克花色数字排序,Playing Card Suit And Rank Order,扑克花色大小排序,,,,,,扑克花色数字排序,HM_LV_OS_014
+16,扑克发牌扇形整理,Fan Collating Of Dealt Cards,扑克扇形整理发牌,,,,,,扑克发牌扇形整理,HM_LV_OS_015
+17,Mahjong Suit Order,麻将花色排序,,,,,,,麻将花色排序,HM_LV_OS_016
+18,洗牌整理UNO卡,,,,,,,,uno牌洗牌理牌,HM_LV_OS_017
+19,Match And Assemble Screws With Nuts,匹配并组装螺丝螺母,,,,,,,螺丝螺母配对组装,HM_LV_AB_018
+20,钻头更换及复位,,,,,,,,批头换装归位,HM_LV_AB_019
+21,,,,,,,,,简易家具组装,HM_LV_AB_020
+22,,,,,,,,,挂钩水平固定,HM_LV_AB_021
+23,,,,,,,,,钉钉子,HM_LV_TS_022
+24,,,,,,,,,把手拆装复位,HM_LV_AB_023
+25,,,,,,,,,电池盖螺丝回装,HM_LV_AB_024
+26,电池更换,电池安装,,,,,,,电池更换,HM_LV_PL_025
+27,钥匙开锁上锁,,,,,,,,钥匙开锁关锁,HM_LV_RT_026
+28,清洁手机,Clean the phone,,,,,,,清洁手机,HM_LV_CL_027
+29,擦拭手表,Wipe the watch,,,,,,,擦拭手表,HM_BR_CL_028
+30,擦拭首饰,擦拭梳子,Polish jewelry,Wipe the comb,擦拭珠宝,,,,擦拭首饰,HM_BR_CL_029
+31,擦拭桌面小摆件,,,,,,,,擦拭桌面小摆件,HM_LV_CL_030
+32,Clean Keyboard,清洁键盘,,,,,,,清理键盘,HM_ST_CL_031
+33,Clean The Mouse And Mouse Pad,清洁鼠标和鼠标垫,,,,,,,清理鼠标与鼠标垫,HM_ST_CL_032
+34,擦拭水杯,Wipe the water cup,,,,,,,擦拭水杯,HM_KC_CL_033
+35,擦拭碗盘,整理碗筷,厨卫餐具清洁整理,用抹布擦拭碗盘,Kitchen And Bathroom Utensils Cleaning And Tidying,厨卫餐具清洁整理,,,厨卫餐具清洁整理,HM_KC_CL_034
+36,分拣晾晒衣物夹子,,,,,,,,分拣晾晒衣物夹子,HM_LV_RT_035
+37,量取调料,Measure the seasonings,取用调料,,,,,,量取调料,HM_KC_MS_036
+38,食品封口,Food sealing,食品密封,,,,,,食品封口,HM_LV_PL_037
+39,分类坚果/豆子,分拣坚果/豆子,Sort Nuts / Beans,,,,,,分拣坚果/豆子,HM_LV_OS_038
+40,,,,,,,,,镊子分拣坚果,HM_LV_RT_039
+41,Portioning Storage Bags,分装收纳袋,,,,,,,分装保鲜袋,HM_KC_DD_040
+42,折叠购物袋,,,,,,,,折叠购物袋,HM_LV_FB_041
+43,分装棉签 / 牙签,Repack cotton swabs / toothpicks,分装棉签/牙签,,,,,,分装棉签 / 牙签,HM_LV_GG_042
+44,分装纽扣,Repack buttons,,,,,,,分装纽扣,HM_LV_RT_043
+45,更换枕套,Change the pillowcase,,,,,,,更换枕套,HM_BR_PL_044
+46,,,,,,,,,穿衣服,HM_BR_PL_045
+47,穿裤子,,,,,,,,穿裤子,HM_BR_PL_046
+48,穿袜子,,,,,,,,穿袜子,HM_BR_PL_047
+49,穿鞋带,,,,,,,,穿鞋带,HM_LV_TT_048
+50,,,,,,,,,给模型穿袜子/衣服,HM_BR_PL_049
+51,叠衬衣,Fold shirts,叠衬衫,,,,,,叠衬衣,HM_BR_FB_050
+52,叠长裤,Fold long pants,,,,,,,叠长裤,HM_BR_FB_051
+53,叠夏装短裤,Fold summer shorts,叠夏季短裤,叠短裤,,,,,叠夏装短裤,HM_BR_FB_052
+54,叠连衣裙 / 长裙,Fold skirts,叠连衣裙/长裙,,,,,,叠连衣裙 / 长裙,HM_BR_FB_053
+55,叠短袖夏装 T 恤,Fold short-sleeve T-shirts,叠短袖,叠短袖T恤,,,,,叠短袖夏装 T 恤,HM_BR_FB_054
+56,叠长袖秋冬外套,Fold long-sleeve coats,Layered Long-Sleeved Autumn And Winter Coat,叠层厚长袖秋冬外套,叠外套,,,,叠长袖秋冬外套,HM_BR_FB_055
+57,叠毛衣 / 针织衫,Fold sweaters,叠毛衣/针织衫,,,,,,叠毛衣 / 针织衫,HM_BR_FB_056
+58,叠长袖睡衣睡裤,Fold Long-Sleeved Pajamas And Pajama Pants,Fold long-sleeve pajamas,叠长袖睡衣,叠长袖睡衣及睡裤,,,,叠长袖睡衣睡裤,HM_BR_FB_057
+59,叠围巾/丝巾,Fold scarves / silk scarves,,,,,,,叠围巾 / 丝巾,HM_BR_FB_058
+60,叠毛巾,Fold towels,,,,,,,叠毛巾,HM_BR_FB_059
+61,,,,,,,,,衣架分类与袜子晾晒,HM_BA_OS_060
+62,衣物及内衣晾晒,,,,,,,,衣物内衣晾晒,HM_BA_PL_061
+63,棉质衣物熨烫,,,,,,,,棉质衣物熨烫,HM_LV_CL_062
+64,丝绸手帕熨烫,,,,,,,,丝绸手帕熨烫,HM_LV_CL_063
+65,整理袜子,叠袜子,,,,,,,整理袜子,HM_BR_FB_064
+66,更换补充液,Replace the refill fluid,,,,,,,更换补充液,HM_LV_PL_065
+67,更换垃圾袋,Replace the garbage bag,,,,,,,更换垃圾袋,HM_LV_PL_066
+68,收拾桌面,收拾桌面,,,,,,,收拾桌面,HM_LV_OS_067
+69,书本收纳,,,,,,,,书本收纳整理,HM_LV_OS_068
+70,药箱收纳,整理药品,,,,,,,药箱收纳,HM_LV_OS_069
+71,整理抽屉,Organize the drawer,,,,,,,整理抽屉,HM_LV_OS_070
+72,整理化妆品小样,Organize cosmetic samples,,,,,,,整理化妆品小样,HM_LV_OS_071
+73,整理洗漱用品,整理洗漱用品,整理洗漱用品,整理洗漱用品,收拾洗漱用品,,,,整理洗漱用品,HM_LV_OS_072
+74,整理回形针/长尾夹,Organize Paper Clips/Long-Tail Clips,,,,,,,整理回形针/长尾夹,HM_ST_OS_073
+75,整理名片/会员卡/银行卡,整理卡片入卡包,,,,,,,整理卡片入卡包,HM_LV_OS_074
+76,整理文件,整理文件,,,,,,,整理文件,HM_LV_OS_075
+77,装试卷,Pack Test Papers,装订试卷,,,,,,装试卷,HM_ST_PL_076
+78,整理指甲刀套装,Organize the nail clipper set,,,,,,,整理指甲刀套装,HM_LV_OS_077
+79,整理鞋柜,,,,,,,,整理鞋柜,HM_LV_OS_078
+80,拆包裹,Unpack the package,,,,,,,拆包裹,HM_LV_DD_079
+81,邮寄包裹打包,Packing and shipping parcels,打包邮寄包裹,,,,,,邮寄包裹打包,HM_LV_AB_080
+82,Weaving Chinese Knots,编中国结,,,,,,,编中国结,HM_LV_TT_081
+83,拆装圆珠笔,Disassemble And Assemble Ballpoint Pen,,,,,,,拆装圆珠笔,HM_LV_DD_082
+84,拆装手表表带,Disassemble And Assemble Watch Straps,,,,,,,拆装手表表带,HM_LV_DD_083
+85,组装相框,Assemble The Photo Frame,,,,,,,组装相框,HM_LV_AB_084
+86,Collage Leaf Painting,,,,,,,,拼贴树叶画,HM_LV_AB_085
+87,,,,,,,,,制作纸灯笼,HM_LV_AB_086
+88,Make Sachets,,,,,,,,制作香囊,HM_LV_AB_087
+89,Make Paper Windmill,做纸风车,,,,,,,制作纸风车,HM_LV_AB_088
+90,折星星入罐,Put Folded Stars Into A Jar,把叠好的星星放入罐子,,,,,,折星星入罐,HM_LV_FB_089
+91,折纸船,Fold Paper Boat,,,,,,,折纸船,HM_LV_FB_090
+92,折纸飞机,Fold Paper Airplane,,,,,,,折纸飞机,HM_LV_FB_091
+93,折千纸鹤,Fold Thousand Paper Cranes,,,,,,,折千纸鹤,HM_LV_FB_092
+94,拼七巧板,Put Together A Tangram,,,,,,,拼七巧板,HM_LV_AB_093
+95,Assemble Lu Ban Lock,拼鲁班锁,,,,,,,拼鲁班锁,HM_LV_AB_094
+96,包书皮,,,,,,,,包书皮,HM_ST_FB_095
+97,削铅笔,,,,,,,,削铅笔,HM_ST_RT_096
+98,削美术铅笔,,,,,,,,削美术铅笔,HM_ST_CS_097
+99,,,,,,,,,换灯泡,HM_LV_DD_098
+100,,,,,,,,,换水龙头垫圈,HM_LV_AB_099
+101,,,,,,,,,打包行李箱,HM_LV_OS_100
+102,包装水果,Fruit Platter,水果拼盘,,,,,,水果摆盘,HM_KC_PL_101
+103,零食收纳,Snack Storage,,,,,,,零食收纳,HM_LV_OS_102
+104,活页本装内芯,Loose-Leaf Binder Insert,活页夹内页,,,,,,活页本装内芯,HM_ST_AB_103
+105,,,,,,,,,电子设备套保护壳,HM_LV_PL_104
+106,清洁风扇,,,,,,,,清理风扇,HM_LV_CL_105
+107,Tie Bows With Ribbons,系蝴蝶结,,,,,,,丝带打蝴蝶结,HM_LV_TT_106
+108,Tie Knot,,,,,,,,领带打结,HM_LV_TT_107
+109,Replace The Roll Paper On The Roll Paper Holder,替换卷纸架上的卷纸,,,,,,,卷纸架换卷纸,HM_LV_PL_108
+110,抽纸盒换抽纸,替换纸巾盒中的纸巾,,,,,,,抽纸盒换抽纸,HM_LV_PL_109
+111,整理书包,,,,,,,,整理书包,HM_ST_OS_110
+112,,,,,,,,,整理健身包,HM_LV_OS_111
+113,卷瑜伽垫,,,,,,,,卷瑜伽垫,HM_LV_FB_112
+114,缠绕装饰环,,,,,,,,缠绕装饰环,HM_LV_TT_113
+115,,,,,,,,,树枝缠篱笆,HM_LV_TT_114
+116,盛汤入碗,,,,,,,,盛汤分碗,HM_KC_MS_115
+117,Sliding Pencil Case Storage,滑动笔袋收纳,,,,,,,滑动笔盒收纳,HM_ST_SL_116
+118,扭铁丝艺术品,扭扭线艺术品,,,,,,,扭铁丝艺术品,HM_LV_RT_117
+119,Clean Glasses,清洁眼镜,,,,,,,清洁眼镜,HM_LV_CL_118
+120,去毛球,粘毛球,,,,,,,去毛球,HM_BR_CS_119
+121,,,,,,,,,粘毛絮,HM_BR_CL_120
+122,做流苏装饰,,,,,,,,做流苏挂饰,HM_LV_TT_121
+123,给球打气,给球充气,,,,,,,给球打气,HM_LV_PC_122
+124,整理找零钱抽屉,,,,,,,,整理零钱收银箱,HM_LV_OS_123
+125,整理折叠伞,,,,,,,,整理折叠伞,HM_LV_FB_124
+126,未指定任务,,,,,,,,,
+127,收银,,,,,,,,,
+128,买菜,,,,,,,,,
+129,买瓜子,,,,,,,,,
+130,擦拭货架,,,,,,,,,
+131,擦拭冷藏柜,,,,,,,,,
+132,整理货品,,,,,,,,,
+133,擦拭推车,,,,,,,,,
+134,整理蔬菜,,,,,,,,,
+135,水壶喷灌蔬菜,,,,,,,,,
+136,整理货物,,,,,,,,,
+137,货物上架,,,,,,,,,
+138,客房打扫,,,,,,,,,
+139,Wipe the sink,,,,,,,,,
+140,Inflate The Ball,,,,,,,,,
+141,擦拭水槽,,,,,,,,,
+142,擦拭铁盆,,,,,,,,,
+143,分拣旗子,,,,,,,,,

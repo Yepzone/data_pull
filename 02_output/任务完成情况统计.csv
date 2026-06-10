@@ -1,0 +1,143 @@
+﻿序号,任务ID,中文名,英文名,记录数,原始上送时长(分钟),原始上送时长(小时),有效时长总和(分钟),有效时长总和(小时),状态,来源
+1,HM_LV_DD_001,拆卸玩具,Disassemble Toys,2329,8594.8,143.25,7780.42,129.67,已采集,任务ID表
+2,HM_LV_AB_002,组装玩具,Assemble Toys,2204,10650.4,177.51,9892.95,164.88,已采集,任务ID表
+3,HM_LV_OS_003,整理玩具,Organize Toys,4716,28319.9,472.0,24536.07,408.93,已采集,任务ID表
+4,HM_LV_AB_004,变形金刚拼装,Transformers Assembly,261,1888.5,31.48,1742.36,29.04,已采集,任务ID表
+5,HM_LV_AB_005,模型拼装（乐高/高达）,Model Assembly (Lego/Gundam),342,3643.3,60.72,3061.34,51.02,已采集,任务ID表
+6,HM_LV_AB_006,拼拼图,Do Puzzles,993,11478.7,191.31,10439.23,173.99,已采集,任务ID表
+7,HM_LV_RT_007,分拣乐高 / 积木零件,Sort Lego/Block,5323,30998.0,516.63,25999.01,433.32,已采集,任务ID表
+8,HM_LV_OS_008,积木分类收纳,Block Classification And Storage,172,5288.2,88.14,5079.08,84.65,已采集,任务ID表
+9,HM_LV_RT_009,分拣棋子,Sort The Chess Pieces,3164,21338.2,355.64,19142.36,319.04,已采集,任务ID表
+10,HM_LV_FB_010,折纸,Origami,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+11,HM_LV_TT_011,解开打结的粗线,Untangle The Knotted Thick Thread,574,9212.6,153.54,9047.6,150.79,已采集,任务ID表
+12,HM_LV_OS_012,整理线材充电头,Organize The Charging Head Of The Wire,3233,22244.8,370.75,20719.3,345.32,已采集,任务ID表
+13,HM_BR_FB_013,整理腰带,Organize Belts,2637,20370.7,339.51,18637.36,310.62,已采集,任务ID表
+14,HM_LV_OS_014,扑克花色数字排序,Playing Card Suit And Rank Order,660,4013.8,66.9,2813.87,46.9,已采集,任务ID表
+15,HM_LV_OS_015,扑克发牌扇形整理,Fan Collating Of Dealt Cards,2483,14006.4,233.44,6671.1,111.18,已采集,任务ID表
+16,HM_LV_OS_016,麻将花色排序,Mahjong Suit Order,693,7488.6,124.81,6855.49,114.26,已采集,任务ID表
+17,HM_LV_OS_017,uno牌洗牌理牌,Shuffle And Organize Uno Cards,242,3533.8,58.9,2698.97,44.98,已采集,任务ID表
+18,HM_LV_AB_018,螺丝螺母配对组装,Match And Assemble Screws With Nuts,384,3418.9,56.98,3137.67,52.29,已采集,任务ID表
+19,HM_LV_AB_019,批头换装归位,Bit Replacement And Resetting,51,363.1,6.05,363.1,6.05,已采集,任务ID表
+20,HM_LV_AB_020,简易家具组装,Assemble Simple Furniture,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+21,HM_LV_AB_021,挂钩水平固定,Fix The Hooks Horizontally,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+22,HM_LV_TS_022,钉钉子,Drive Nails,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+23,HM_LV_AB_023,把手拆装复位,Disassemble And Reset The Handle,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+24,HM_LV_AB_024,电池盖螺丝回装,Reinstall the Battery Cover Screws,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+25,HM_LV_PL_025,电池更换,Battery Replacement,3025,17277.5,287.96,12191.3,203.19,已采集,任务ID表
+26,HM_LV_RT_026,钥匙开锁关锁,Key Unlocks And Locks,64,263.5,4.39,242.47,4.04,已采集,任务ID表
+27,HM_LV_CL_027,清洁手机,Clean The Phone,2354,17214.3,286.91,12462.08,207.7,已采集,任务ID表
+28,HM_BR_CL_028,擦拭手表,Wipe The Watch,1728,12950.2,215.84,9435.19,157.25,已采集,任务ID表
+29,HM_BR_CL_029,擦拭首饰,Wipe Jewelry,5575,39417.8,656.96,34176.32,569.61,已采集,任务ID表
+30,HM_LV_CL_030,擦拭桌面小摆件,Wipe The Small Ornaments,3335,26785.2,446.42,23843.07,397.38,已采集,任务ID表
+31,HM_ST_CL_031,清理键盘,Clean Keyboard,337,3794.7,63.24,3595.39,59.92,已采集,任务ID表
+32,HM_ST_CL_032,清理鼠标与鼠标垫,Clean The Mouse And Mouse Pad,180,2296.9,38.28,2165.2,36.09,已采集,任务ID表
+33,HM_KC_CL_033,擦拭水杯,Wipe The Water Cup,3045,23179.4,386.32,19073.5,317.89,已采集,任务ID表
+34,HM_KC_CL_034,厨卫餐具清洁整理,Kitchen And Bathroom Utensils Cleaning And Tidying,13017,86278.9,1437.98,61219.96,1020.33,已采集,任务ID表
+35,HM_LV_RT_035,分拣晾晒衣物夹子,Sorting And Drying Clothes Clips,3978,17241.0,287.35,15570.49,259.51,已采集,任务ID表
+36,HM_KC_MS_036,量取调料,Scoop And Level The Seasoning,1492,12763.7,212.73,11670.9,194.52,已采集,任务ID表
+37,HM_LV_PL_037,食品封口,Food Sealing,1687,10467.1,174.45,9964.71,166.08,已采集,任务ID表
+38,HM_LV_OS_038,分拣坚果/豆子,Sort Nuts / Beans,5751,43184.0,719.73,33701.35,561.69,已采集,任务ID表
+39,HM_LV_RT_039,镊子分拣坚果,Sort Nuts With Tweezers,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+40,HM_KC_DD_040,分装保鲜袋,Portioning Storage Bags,264,5359.0,89.32,5181.79,86.36,已采集,任务ID表
+41,HM_LV_FB_041,折叠购物袋,Fold Shopping Bag,4385,28427.2,473.79,25692.05,428.2,已采集,任务ID表
+42,HM_LV_GG_042,分装棉签 / 牙签,Dispensed Cotton Swabs / Toothpicks,4735,39383.7,656.4,33740.16,562.34,已采集,任务ID表
+43,HM_LV_RT_043,分装纽扣,Packaged Buttons,1205,10389.1,173.15,9002.82,150.05,已采集,任务ID表
+44,HM_BR_PL_044,更换枕套,Replace Pillowcase,1843,9698.3,161.64,8460.41,141.01,已采集,任务ID表
+45,HM_BR_PL_045,穿衣服,Get Dressed,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+46,HM_BR_PL_046,穿裤子,Put On Pants,0,17.6,0.29,17.6,0.29,未采集,任务ID表
+47,HM_BR_PL_047,穿袜子,Put On Socks,164,917.7,15.3,750.1,12.5,已采集,任务ID表
+48,HM_LV_TT_048,穿鞋带,Thread The Shoelace,2178,17343.8,289.06,15331.46,255.52,已采集,任务ID表
+49,HM_BR_PL_049,给模型穿袜子/衣服,Put Socks/Clothes On The Model,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+50,HM_BR_FB_050,叠衬衣,,2040,16527.5,275.46,14856.75,247.61,已采集,任务ID表
+51,HM_BR_FB_051,叠长裤,Fold Long Pants,2866,21043.4,350.72,19993.45,333.22,已采集,任务ID表
+52,HM_BR_FB_052,叠夏装短裤,Stack Summer Shorts,3470,21149.1,352.48,18908.19,315.14,已采集,任务ID表
+53,HM_BR_FB_053,叠连衣裙 / 长裙,Fold Dresses / Long Skirts,1585,13948.6,232.48,12787.09,213.12,已采集,任务ID表
+54,HM_BR_FB_054,叠短袖夏装 T 恤,Stacked Short-Sleeved Summer T-Shirts,2667,18810.2,313.5,16142.2,269.04,已采集,任务ID表
+55,HM_BR_FB_055,叠长袖秋冬外套,Layered Long-Sleeved Autumn And Winter Coat,1534,12825.7,213.76,12182.95,203.05,已采集,任务ID表
+56,HM_BR_FB_056,叠毛衣 / 针织衫,Fold Sweaters / Knitted Tops,1605,12333.0,205.55,11340.94,189.02,已采集,任务ID表
+57,HM_BR_FB_057,叠长袖睡衣睡裤,Fold Long-Sleeved Pajamas And Pajama Pants,1221,10417.4,173.62,9551.37,159.19,已采集,任务ID表
+58,HM_BR_FB_058,叠围巾 / 丝巾,Fold Scarf / Silk Scarf,1600,13522.5,225.38,12738.31,212.31,已采集,任务ID表
+59,HM_BR_FB_059,叠毛巾,Fold Towels,4046,28560.0,476.0,26623.43,443.72,已采集,任务ID表
+60,HM_BA_OS_060,衣架分类与袜子晾晒,Hanger Classification And Sock Drying,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+61,HM_BA_PL_061,衣物内衣晾晒,Clothes And Underwear Drying,3,22.0,0.37,17.0,0.28,已采集,任务ID表
+62,HM_LV_CL_062,棉质衣物熨烫,Ironing Of Cotton Clothing,139,4100.8,68.35,3899.94,65.0,已采集,任务ID表
+63,HM_LV_CL_063,丝绸手帕熨烫,Silk Handkerchief Ironing,41,1689.5,28.16,1652.0,27.53,已采集,任务ID表
+64,HM_BR_FB_064,整理袜子,Sock Pairing And Folding,6249,34337.3,572.29,30523.88,508.73,已采集,任务ID表
+65,HM_LV_PL_065,更换补充液,Replace The Replenisher,2186,9203.7,153.4,8495.73,141.6,已采集,任务ID表
+66,HM_LV_PL_066,更换垃圾袋,Replace The Trash Bag,2135,10233.3,170.55,6571.03,109.52,已采集,任务ID表
+67,HM_LV_OS_067,收拾桌面,Clean Table,4395,25307.9,421.8,21100.47,351.67,已采集,任务ID表
+68,HM_LV_OS_068,书本收纳整理,Organize Books,4617,27541.0,459.02,22733.5,378.89,已采集,任务ID表
+69,HM_LV_OS_069,药箱收纳,Organize Meds,5026,24961.1,416.02,21294.69,354.91,已采集,任务ID表
+70,HM_LV_OS_070,整理抽屉,Organize Drawers,1658,11626.2,193.77,9959.9,166.0,已采集,任务ID表
+71,HM_LV_OS_071,整理化妆品小样,Organize Cosmetic Samples,2835,16244.4,270.74,13793.98,229.9,已采集,任务ID表
+72,HM_LV_OS_072,整理洗漱用品,Organize Toiletries,2751,15878.1,264.64,11445.61,190.76,已采集,任务ID表
+73,HM_ST_OS_073,整理回形针/长尾夹,Organize Paper Clips/Long-Tail Clips,1061,11473.8,191.23,10832.89,180.55,已采集,任务ID表
+74,HM_LV_OS_074,整理卡片入卡包,Organize Cards Into Card Packs,3689,20362.0,339.37,18041.27,300.69,已采集,任务ID表
+75,HM_LV_OS_075,整理文件,Organize Files,2521,19304.5,321.74,16505.75,275.1,已采集,任务ID表
+76,HM_ST_PL_076,装试卷,Pack Test Papers,286,4158.8,69.31,3652.37,60.87,已采集,任务ID表
+77,HM_LV_OS_077,整理指甲刀套装,Organize Nail Clipper Set,3513,16268.7,271.15,14839.7,247.33,已采集,任务ID表
+78,HM_LV_OS_078,整理鞋柜,Organize The Shoe Cabinet,1332,8771.1,146.18,6707.83,111.8,已采集,任务ID表
+79,HM_LV_DD_079,拆包裹,Unwrap Package,603,4563.6,76.06,4226.67,70.44,已采集,任务ID表
+80,HM_LV_AB_080,邮寄包裹打包,Package Parcel For Shipping,772,6472.1,107.87,6086.01,101.43,已采集,任务ID表
+81,HM_LV_TT_081,编中国结,Weaving Chinese Knots,82,1322.0,22.03,1095.86,18.26,已采集,任务ID表
+82,HM_LV_DD_082,拆装圆珠笔,Disassemble And Assemble Ballpoint Pen,1970,17927.8,298.8,15824.45,263.74,已采集,任务ID表
+83,HM_LV_DD_083,拆装手表表带,Disassemble And Assemble Watch Straps,17,119.8,2.0,119.08,1.98,已采集,任务ID表
+84,HM_LV_AB_084,组装相框,Assemble The Photo Frame,147,1272.7,21.21,1261.8,21.03,已采集,任务ID表
+85,HM_LV_AB_085,拼贴树叶画,Collage Leaf Painting,3,19.9,0.33,19.9,0.33,已采集,任务ID表
+86,HM_LV_AB_086,制作纸灯笼,MakePaper Lantern,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+87,HM_LV_AB_087,制作香囊,Make Sachets,89,783.4,13.06,769.66,12.83,已采集,任务ID表
+88,HM_LV_AB_088,制作纸风车,Make Paper Windmill,143,4089.6,68.16,3652.08,60.87,已采集,任务ID表
+89,HM_LV_FB_089,折星星入罐,Put Folded Stars Into A Jar,1082,10032.1,167.2,9331.4,155.52,已采集,任务ID表
+90,HM_LV_FB_090,折纸船,Fold Paper Boat,2059,14729.3,245.49,13027.87,217.13,已采集,任务ID表
+91,HM_LV_FB_091,折纸飞机,Fold  Paper Airplane,2093,12352.0,205.87,11000.84,183.35,已采集,任务ID表
+92,HM_LV_FB_092,折千纸鹤,Fold Thousand Paper Cranes,1296,9779.4,162.99,8904.94,148.42,已采集,任务ID表
+93,HM_LV_AB_093,拼七巧板,Put Together A Tangram,4445,22286.7,371.44,18995.28,316.59,已采集,任务ID表
+94,HM_LV_AB_094,拼鲁班锁,Assemble Lu Ban Lock,9,404.9,6.75,354.06,5.9,已采集,任务ID表
+95,HM_ST_FB_095,包书皮,Book Cover,91,2341.4,39.02,2324.76,38.75,已采集,任务ID表
+96,HM_ST_RT_096,削铅笔,Sharpen Pencils,540,4951.6,82.53,4890.41,81.51,已采集,任务ID表
+97,HM_ST_CS_097,削美术铅笔,Sharpen Art Pencils,311,5086.1,84.77,4950.8,82.51,已采集,任务ID表
+98,HM_LV_DD_098,换灯泡,Replace The Light Bulb,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+99,HM_LV_AB_099,换水龙头垫圈,Replace Faucet Washer,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+100,HM_LV_OS_100,打包行李箱,Pack The Suitcase,0,2717.8,45.3,2717.8,45.3,未采集,任务ID表
+101,HM_KC_PL_101,水果摆盘,Fruit Platter,95,3085.1,51.42,2983.49,49.72,已采集,任务ID表
+102,HM_LV_OS_102,零食收纳,Snack Storage,265,3121.9,52.03,2991.01,49.85,已采集,任务ID表
+103,HM_ST_AB_103,活页本装内芯,Loose-Leaf Binder Insert,660,6582.7,109.71,6123.55,102.06,已采集,任务ID表
+104,HM_LV_PL_104,电子设备套保护壳,Electronic Device Case,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+105,HM_LV_CL_105,清理风扇,Clean The Fan,0,118.4,1.97,118.4,1.97,未采集,任务ID表
+106,HM_LV_TT_106,丝带打蝴蝶结,Tie Bows With Ribbons,518,4753.8,79.23,4483.98,74.73,已采集,任务ID表
+107,HM_LV_TT_107,领带打结,Tie Knot,84,712.9,11.88,685.74,11.43,已采集,任务ID表
+108,HM_LV_PL_108,卷纸架换卷纸,Replace The Roll Paper On The Roll Paper Holder,32,2822.4,47.04,2821.13,47.02,已采集,任务ID表
+109,HM_LV_PL_109,抽纸盒换抽纸,Replace The Tissue In The Tissue Box,152,3024.9,50.41,2565.28,42.75,已采集,任务ID表
+110,HM_ST_OS_110,整理书包,Organize Schoolbag,57,3469.1,57.82,3294.41,54.91,已采集,任务ID表
+111,HM_LV_OS_111,整理健身包,Organize The Gym Bag,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+112,HM_LV_FB_112,卷瑜伽垫,Roll Up The Yoga Mat,0,28.3,0.47,28.3,0.47,未采集,任务ID表
+113,HM_LV_TT_113,缠绕装饰环,Wound Decorative Ring,43,653.0,10.88,653.0,10.88,已采集,任务ID表
+114,HM_LV_TT_114,树枝缠篱笆,Branches Twine Around The Fence,0,0.0,0.0,0.0,0.0,未采集,任务ID表
+115,HM_KC_MS_115,盛汤分碗,Serve Soup Into Bowls,149,2882.2,48.04,2130.9,35.52,已采集,任务ID表
+116,HM_ST_SL_116,滑动笔盒收纳,Sliding Pencil Case Storage,435,4900.6,81.68,4606.14,76.77,已采集,任务ID表
+117,HM_LV_RT_117,扭铁丝艺术品,Twisted Wire Artwork,114,3735.7,62.26,3646.04,60.77,已采集,任务ID表
+118,HM_LV_CL_118,清洁眼镜,Clean Glasses,1095,10069.2,167.82,7270.32,121.17,已采集,任务ID表
+119,HM_BR_CS_119,去毛球,Remove Hairballs,219,6659.0,110.98,6578.01,109.63,已采集,任务ID表
+120,HM_BR_CL_120,粘毛絮,Sticky Lint,23,213.3,3.56,124.78,2.08,已采集,任务ID表
+121,HM_LV_TT_121,做流苏挂饰,Make Tassel Ornaments,1,9.8,0.16,1.67,0.03,已采集,任务ID表
+122,HM_LV_PC_122,给球打气,Inflate The Ball,391,5852.6,97.54,5549.16,92.49,已采集,任务ID表
+123,HM_LV_OS_123,整理零钱收银箱,Organize The Change Cash Drawer,185,3697.5,61.62,2607.01,43.45,已采集,任务ID表
+124,HM_LV_FB_124,整理折叠伞,Organize The Folding Umbrella,578,5720.9,95.35,5631.91,93.87,已采集,任务ID表
+125,,叠衣服,,3838,27455.4,457.59,23301.22,388.35,未映射,QA表-未映射
+126,,扑克花色大小排序,,1681,14365.1,239.42,6691.3,111.52,未映射,QA表-未映射
+127,,未指定任务,,20,103.0,1.72,71.28,1.19,未映射,QA表-未映射
+128,,客房打扫,,9,76.4,1.27,65.83,1.1,未映射,QA表-未映射
+129,,买瓜子,,1,1.4,0.02,1.4,0.02,未映射,QA表-未映射
+130,,买菜,,1,1.7,0.03,1.7,0.03,未映射,QA表-未映射
+131,,擦拭冷藏柜,,1,1.1,0.02,1.1,0.02,未映射,QA表-未映射
+132,,擦拭推车,,1,1.9,0.03,1.9,0.03,未映射,QA表-未映射
+133,,分拣旗子,,1,7.5,0.12,3.94,0.07,未映射,QA表-未映射
+134,,整理货品,,1,1.0,0.02,1.0,0.02,未映射,QA表-未映射
+135,,擦拭货架,,1,1.6,0.03,1.6,0.03,未映射,QA表-未映射
+136,,整理蔬菜,,1,2.1,0.04,2.1,0.04,未映射,QA表-未映射
+137,,收银,,1,0.7,0.01,0.7,0.01,未映射,QA表-未映射
+138,,水壶喷灌蔬菜,,1,0.5,0.01,0.5,0.01,未映射,QA表-未映射
+139,,整理货物,,1,2.3,0.04,2.3,0.04,未映射,QA表-未映射
+140,,货物上架,,1,1.4,0.02,1.4,0.02,未映射,QA表-未映射
+141,,拆装并复位把手,,0,77.9,1.3,77.9,1.3,未映射,QA表-未映射
+,汇总,,,184282,1297591.4,21626.52,1107972.89,18466.21,,
